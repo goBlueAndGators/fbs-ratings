@@ -1,0 +1,62 @@
+[
+  {
+    "weekLabel": "Week 15",
+    "gameDate": "2026-12-05",
+    "matchup": "Indiana vs UCLA",
+    "pickText": "UCLA +13.75",
+    "marketText": "Indiana -13.75",
+    "modelText": "Indiana -4.66",
+    "difference": 9.09,
+    "band": "A"
+  },
+  {
+    "weekLabel": "Week 15",
+    "gameDate": "2026-12-05",
+    "matchup": "North Texas at UTSA",
+    "pickText": "North Texas +7.5",
+    "marketText": "UTSA -7.5",
+    "modelText": "North Texas -1.09",
+    "difference": 8.59,
+    "band": "A"
+  },
+  {
+    "weekLabel": "Week 15",
+    "gameDate": "2026-12-05",
+    "matchup": "Wake Forest vs Miami (FL)",
+    "pickText": "Wake Forest +3.25",
+    "marketText": "Miami (FL) -3.25",
+    "modelText": "Wake Forest -2.76",
+    "difference": 6.01,
+    "band": "B"
+  },
+  {
+    "weekLabel": "Week 15",
+    "gameDate": "2026-12-05",
+    "matchup": "Texas vs Georgia",
+    "pickText": "Texas +9.5",
+    "marketText": "Georgia -9.5",
+    "modelText": "Georgia -5.87",
+    "difference": 3.63,
+    "band": "C"
+  },
+  {
+    "weekLabel": "Week 15",
+    "gameDate": "2026-12-04",
+    "matchup": "San Diego St. at Boise St.",
+    "pickText": "San Diego St. +16.5",
+    "marketText": "Boise St. -16.5",
+    "modelText": "Boise St. -13.48",
+    "difference": 3.02,
+    "band": "C"
+  },
+  {
+    "weekLabel": "Week 15",
+    "gameDate": "2026-12-04",
+    "matchup": "Texas Tech vs Utah",
+    "pickText": "Utah -2.5",
+    "marketText": "Utah -2.5",
+    "modelText": "Utah -5.14",
+    "difference": 2.64,
+    "band": "C"
+  }
+]

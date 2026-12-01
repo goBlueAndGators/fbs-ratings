@@ -1,0 +1,25 @@
+# Raw scraped tables (users fetch their own data)
+partials/
+
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local config
+.env
+.env.*
+!.env.example
+config.local.*
+*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
