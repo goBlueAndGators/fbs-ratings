@@ -22,6 +22,15 @@ Top of the FBS list: Wake Forest 84.98, Georgia 84.56, Notre Dame
 83.57, New Mexico 79.27, Georgia Southern 77.25, North Dakota State
 75.11, Toledo 73.58. UTEP is last in both lists.
 
+## The playoff field
+
+If the season ended today, the model field is the top 5 conference
+champs plus the next 7 teams. Wake Forest, Georgia, Utah, and Indiana
+take the four byes. The full bracket is in
+cfp_model_field_2026_11_30.png, built from the version 10 ratings
+through games played Saturday, November 28, 2026. Champs are
+projected: the highest rated team in each conference.
+
 ## The 12 components
 
 Every component is a season to date rate or rank for the team, drawn
@@ -146,6 +155,7 @@ version control.
 compute_ratings_12stat.py     the ratings engine
 scrape_ncaa_v14.py            the NCAA.com scraper
 build_week15_picks_v10.py     the Week 15 pick builder, an example slate
+cfp_model_field_2026_11_30.png   the 12 team playoff field graphic, from the version 10 ratings
 methodology.md                full version history, v1 through v14, with data notes
 data/g5_ratings_2026_v14_12stat.csv   the current G5 ratings
 data/fbs_ratings_2026_v10_12stat.csv  the current FBS ratings
