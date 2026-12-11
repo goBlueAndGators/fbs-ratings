@@ -31,6 +31,20 @@ cfp_model_field_2026_11_30.png, built from the version 10 ratings
 through games played Saturday, November 28, 2026. Champs are
 projected: the highest rated team in each conference.
 
+After the conference championship games, the version 11 ratings
+produced a model field of Georgia, Wake Forest, Indiana, and Utah
+with byes, then Notre Dame, Miami (FL), Iowa, Liberty, Arizona,
+Tennessee, Louisville, and Georgia Southern. The committee field
+announced December 6, 2026 shares 8 of those 12 teams.
+cfp_field_vs_actual_2026_12_11.png puts the two fields side by
+side. cfp_title_odds_2026_12_11.png plays both brackets through
+with the version 11 ratings and the spread formula from this repo:
+Georgia and Wake Forest are near co favorites in either bracket at
+about 23 percent each, and the seeding swing moves Indiana from
+10.0 percent with a bye to 4.3 percent as the actual 9 seed, while
+Notre Dame rises from 10.9 percent to 17.1 percent with the real
+bye.
+
 ## The 12 components
 
 Every component is a season to date rate or rank for the team, drawn
@@ -156,6 +170,8 @@ compute_ratings_12stat.py     the ratings engine
 scrape_ncaa_v14.py            the NCAA.com scraper
 build_week15_picks_v10.py     the Week 15 pick builder, an example slate
 cfp_model_field_2026_11_30.png   the 12 team playoff field graphic, from the version 10 ratings
+cfp_field_vs_actual_2026_12_11.png   the model field against the actual committee field, from the version 11 ratings
+cfp_title_odds_2026_12_11.png   title chances in both brackets, from the version 11 ratings
 methodology.md                full version history, v1 through v14, with data notes
 data/g5_ratings_2026_v14_12stat.csv   the current G5 ratings
 data/fbs_ratings_2026_v10_12stat.csv  the current FBS ratings
